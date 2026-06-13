@@ -39,5 +39,5 @@ lapis-openocd-2026-06-13.zip
 
 　zipファイルには実行に必要なdllも同梱されています。
 
-　zipファイルを解凍し、「[C:\\lapis-openocd](file:///C:/lapis-openocd)」のような適切なフォルダーに置いて、お使いください。
+　zipファイルを解凍し、「[C:\\lapis-openocd](file:///C:/lapis-openocd)」のような適切なフォルダーに置いてください。
 
